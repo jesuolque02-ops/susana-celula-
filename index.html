@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>La Célula Vegetal y Animal | I.E.P.S. N°10073</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header">
+  <div class="header-inner">
+    <div class="header-logo">
+      <div class="logo-icon">🔬</div>
+      <div class="header-text">
+        <span class="school-name">I.E.P.S. N°10073 "Virgen de Fátima"</span>
+        <span class="subject-name">Ciencia y Tecnología • 1° de Secundaria</span>
+      </div>
+    </div>
+    <div class="header-score" id="headerScore">
+      <i class="fas fa-star"></i> <span id="totalPoints">0</span> pts
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== NAV SIDEBAR ===== -->
+<nav class="sidebar" id="sidebar">
+  <div class="sidebar-header">
+    <span>📚 Contenidos</span>
+    <button class="close-sidebar" id="closeSidebar"><i class="fas fa-times"></i></button>
+  </div>
+  <ul class="nav-list">
+    <li><a href="#intro" class="nav-link" data-section="intro"><span class="nav-icon">🏠</span>Inicio</a></li>
+    <li><a href="#que-es" class="nav-link" data-section="que-es"><span class="nav-icon">🔬</span>¿Qué es la Célula?</a></li>
+    <li><a href="#tipos" class="nav-link" data-section="tipos"><span class="nav-icon">🦠</span>Tipos de Células</a></li>
+    <li><a href="#animal" class="nav-link" data-section="animal"><span class="nav-icon">🐾</span>Célula Animal</a></li>
+    <li><a href="#vegetal" class="nav-link" data-section="vegetal"><span class="nav-icon">🌿</span>Célula Vegetal</a></li>
+    <li><a href="#comparacion" class="nav-link" data-section="comparacion"><span class="nav-icon">⚖️</span>Comparación</a></li>
+    <li><a href="#fotosintesis" class="nav-link" data-section="fotosintesis"><span class="nav-icon">☀️</span>Fotosíntesis</a></li>
+    <li><a href="#actividad" class="nav-link" data-section="actividad"><span class="nav-icon">🎮</span>Actividad: Arrastra</a></li>
+    <li><a href="#quiz" class="nav-link" data-section="quiz"><span class="nav-icon">✅</span>Autoevaluación</a></li>
+  </ul>
+  <div class="sidebar-progress">
+    <p>Tu progreso</p>
+    <div class="progress-bar-wrap">
+      <div class="progress-bar-fill" id="sidebarProgress" style="width:0%"></div>
+    </div>
+    <span id="sidebarProgressText">0%</span>
+  </div>
+</nav>
+<div class="overlay" id="overlay"></div>
+
+<!-- ===== MAIN CONTENT ===== -->
+<main class="main-content">
+
+  <!-- HERO -->
+  <section id="intro" class="section hero-section">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="hero-badge">🔬 Objeto Virtual de Aprendizaje</div>
+      <h1 class="hero-title">La Célula<br><span>Vegetal y Animal</span></h1>
+      <p class="hero-subtitle">Docente: <strong>Susana Olivos Quesquén</strong></p>
+      <p class="hero-desc">Explora el fascinante mundo microscópico de la vida. Aprende, juega y demuestra tus conocimientos sobre las células.</p>
+      <div class="hero-buttons">
+        <a href="#que-es" class="btn btn-primary">¡Comenzar! <i class="fas fa-arrow-right"></i></a>
+        <a href="#quiz" class="btn btn-outline">Ir al Quiz <i class="fas fa-question-circle"></i></a>
+      </div>
+      <div class="hero-cells-anim">
+        <div class="cell-bubble c1">🧫</div>
+        <div class="cell-bubble c2">🌿</div>
+        <div class="cell-bubble c3">🦠</div>
+        <div class="cell-bubble c4">⚗️</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUÉ ES LA CÉLULA -->
+  <section id="que-es" class="section fade-in-section">
+    <div class="section-header">
+      <span class="section-badge">Tema 1</span>
+      <h2>¿Qué es la Célula?</h2>
+    </div>
+    <div class="cards-row">
+      <div class="info-card glass">
+        <div class="card-icon">🔬</div>
+        <h3>Definición</h3>
+        <p>La célula es la <strong>unidad básica, estructural y funcional</strong> de todos los seres vivos. Es tan pequeña que solo puede verse con un microscopio.</p>
+      </div>
+      <div class="info-card glass">
+        <div class="card-icon">🧑‍🔬</div>
+        <h3>Descubierta por</h3>
+        <p><strong>Robert Hooke</strong> en 1665, al observar corcho con un microscopio primitivo. Fue el primero en usar la palabra "célula".</p>
+      </div>
+      <div class="info-card glass">
+        <div class="card-icon">🧬</div>
+        <h3>Teoría Celular</h3>
+        <p>Todo ser vivo está formado por células, y estas <strong>solo provienen de células preexistentes</strong>. Esta es la base de la biología moderna.</p>
+      </div>
+    </div>
+
+    <!-- Mini actividad: dato curioso -->
+    <div class="fun-fact-box" id="funFact1">
+      <div class="fun-fact-inner">
+        <span class="fun-fact-emoji">🤔</span>
+        <div>
+          <strong>¿Sabías que…?</strong>
+          <p>El cuerpo humano tiene aproximadamente <strong>37 billones de células</strong>. Si las pusieras en fila, darían la vuelta a la Tierra varias veces.</p>
+        </div>
+        <button class="btn-fact-claim" onclick="claimFact('funFact1',5)">¡Interesante! +5pts</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIPOS DE CÉLULAS -->
+  <section id="tipos" class="section fade-in-section alt-bg">
+    <div class="section-header">
+      <span class="section-badge">Tema 2</span>
+      <h2>Tipos de Células</h2>
+    </div>
+    <div class="tipo-cells-grid">
+      <div class="tipo-card procariota">
+        <div class="tipo-header">
+          <span class="tipo-emoji">🦠</span>
+          <h3>Procariota</h3>
+        </div>
+        <ul class="tipo-list">
+          <li><i class="fas fa-times-circle red"></i> Sin núcleo definido</li>
+          <li><i class="fas fa-times-circle red"></i> Material genético disperso en citoplasma</li>
+          <li><i class="fas fa-times-circle red"></i> Sin organelos membranosos</li>
+          <li><i class="fas fa-check-circle green"></i> Más pequeña y sencilla</li>
+          <li><i class="fas fa-bacteria"></i> <strong>Ejemplo:</strong> Bacterias</li>
+        </ul>
+      </div>
+      <div class="vs-badge">VS</div>
+      <div class="tipo-card eucariota">
+        <div class="tipo-header">
+          <span class="tipo-emoji">🌿🐾</span>
+          <h3>Eucariota</h3>
+        </div>
+        <ul class="tipo-list">
+          <li><i class="fas fa-check-circle green"></i> Núcleo definido con membrana nuclear</li>
+          <li><i class="fas fa-check-circle green"></i> ADN organizado en cromosomas</li>
+          <li><i class="fas fa-check-circle green"></i> Organelos especializados</li>
+          <li><i class="fas fa-check-circle green"></i> Más grande y compleja</li>
+          <li><i class="fas fa-leaf"></i> <strong>Ejemplo:</strong> Célula vegetal y animal</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Flashcard mini-game -->
+    <div class="minigame-box">
+      <h4><i class="fas fa-gamepad"></i> Mini-juego: ¿Procariota o Eucariota?</h4>
+      <p class="minigame-desc">Lee la característica y elige el tipo correcto. <span class="points-badge">+3 pts c/u</span></p>
+      <div id="flashcardGame">
+        <div class="flashcard" id="flashcard">
+          <div class="flashcard-text" id="flashcardText">Cargando...</div>
+        </div>
+        <div class="flashcard-buttons">
+          <button class="btn btn-pro" onclick="answerFlash('pro')">🦠 Procariota</button>
+          <button class="btn btn-euc" onclick="answerFlash('euc')">🌿 Eucariota</button>
+        </div>
+        <div id="flashResult" class="flash-result"></div>
+        <div class="flash-score">Aciertos: <span id="flashScore">0</span> / <span id="flashTotal">0</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CÉLULA ANIMAL -->
+  <section id="animal" class="section fade-in-section">
+    <div class="section-header">
+      <span class="section-badge">Tema 3</span>
+      <h2>La Célula Animal</h2>
+    </div>
+    <div class="cell-explorer">
+      <div class="cell-diagram-wrap">
+        <svg class="cell-svg" viewBox="0 0 360 320" xmlns="http://www.w3.org/2000/svg">
+          <!-- Membrana plasmática -->
+          <ellipse cx="180" cy="160" rx="165" ry="145" fill="#FFE0B2" stroke="#FF9800" stroke-width="4" stroke-dasharray="8,4"
+            class="organelo-shape" data-id="membrana-a" tabindex="0"/>
+          <!-- Citoplasma label -->
+          <!-- Núcleo -->
+          <circle cx="180" cy="155" r="52" fill="#E3F2FD" stroke="#1565C0" stroke-width="3"
+            class="organelo-shape" data-id="nucleo-a" tabindex="0"/>
+          <circle cx="180" cy="155" r="20" fill="#BBDEFB" stroke="#1565C0" stroke-width="1.5"/>
+          <text x="180" y="159" text-anchor="middle" font-size="9" fill="#0D47A1" font-weight="bold">Nucléolo</text>
+          <!-- Mitocondrias -->
+          <ellipse cx="90" cy="100" rx="24" ry="14" fill="#C8E6C9" stroke="#388E3C" stroke-width="2"
+            class="organelo-shape" data-id="mito-a" tabindex="0"/>
+          <ellipse cx="290" cy="220" rx="24" ry="14" fill="#C8E6C9" stroke="#388E3C" stroke-width="2"
+            class="organelo-shape" data-id="mito-a" tabindex="0"/>
+          <!-- Lisosomas -->
+          <circle cx="85" cy="215" r="14" fill="#F8BBD0" stroke="#E91E63" stroke-width="2"
+            class="organelo-shape" data-id="liso-a" tabindex="0"/>
+          <circle cx="265" cy="95" r="14" fill="#F8BBD0" stroke="#E91E63" stroke-width="2"
+            class="organelo-shape" data-id="liso-a" tabindex="0"/>
+          <!-- Centrosoma -->
+          <rect x="285" cy="155" x="270" y="148" width="22" height="14" rx="5" fill="#EDE7F6" stroke="#7B1FA2" stroke-width="2"
+            class="organelo-shape" data-id="centro-a" tabindex="0"/>
+          <!-- Ribosomas -->
+          <circle cx="140" cy="240" r="5" fill="#FFCCBC" stroke="#E64A19" stroke-width="1.5"
+            class="organelo-shape" data-id="ribo-a" tabindex="0"/>
+          <circle cx="230" cy="250" r="5" fill="#FFCCBC" stroke="#E64A19" stroke-width="1.5"
+            class="organelo-shape" data-id="ribo-a" tabindex="0"/>
+          <circle cx="120" cy="60" r="5" fill="#FFCCBC" stroke="#E64A19" stroke-width="1.5"
+            class="organelo-shape" data-id="ribo-a" tabindex="0"/>
+          <!-- Labels -->
+          <text x="180" y="148" text-anchor="middle" font-size="10" fill="#0D47A1" font-weight="bold">Núcleo</text>
+          <text x="90" y="98" text-anchor="middle" font-size="8" fill="#1B5E20">Mito.</text>
+          <text x="290" y="218" text-anchor="middle" font-size="8" fill="#1B5E20">Mito.</text>
+          <text x="85" y="213" text-anchor="middle" font-size="8" fill="#880E4F">Liso.</text>
+          <text x="265" y="93" text-anchor="middle" font-size="8" fill="#880E4F">Liso.</text>
+          <text x="281" y="157" text-anchor="middle" font-size="8" fill="#4A148C">Centro</text>
+          <text x="140" y="255" text-anchor="middle" font-size="8" fill="#BF360C">Ribo.</text>
+          <!-- Membrana label -->
+          <text x="180" y="295" text-anchor="middle" font-size="9" fill="#E65100" font-weight="bold">Membrana plasmática</text>
+        </svg>
+        <p class="click-hint"><i class="fas fa-hand-pointer"></i> Haz clic en un organelo para saber más</p>
+      </div>
+      <div class="organelo-info-panel" id="organeloPanel">
+        <div class="organelo-placeholder">
+          <i class="fas fa-microscope"></i>
+          <p>Selecciona un organelo del diagrama para ver su información.</p>
+        </div>
+      </div>
+    </div>
+    <div class="organelos-grid">
+      <div class="organelo-btn" onclick="showOrganelo('membrana-a')"><span>🔵</span> Membrana plasmática</div>
+      <div class="organelo-btn" onclick="showOrganelo('nucleo-a')"><span>🔷</span> Núcleo</div>
+      <div class="organelo-btn" onclick="showOrganelo('mito-a')"><span>🟢</span> Mitocondrias</div>
+      <div class="organelo-btn" onclick="showOrganelo('ribo-a')"><span>🟠</span> Ribosomas</div>
+      <div class="organelo-btn" onclick="showOrganelo('liso-a')"><span>🩷</span> Lisosomas</div>
+      <div class="organelo-btn" onclick="showOrganelo('centro-a')"><span>🟣</span> Centrosoma</div>
+    </div>
+  </section>
+
+  <!-- CÉLULA VEGETAL -->
+  <section id="vegetal" class="section fade-in-section alt-bg">
+    <div class="section-header">
+      <span class="section-badge">Tema 4</span>
+      <h2>La Célula Vegetal</h2>
+    </div>
+    <div class="cell-explorer">
+      <div class="cell-diagram-wrap">
+        <svg class="cell-svg" viewBox="0 0 360 320" xmlns="http://www.w3.org/2000/svg">
+          <!-- Pared celular -->
+          <rect x="12" y="12" width="336" height="296" rx="18" fill="none" stroke="#795548" stroke-width="7"
+            class="organelo-shape" data-id="pared-v" tabindex="0"/>
+          <!-- Membrana -->
+          <rect x="25" y="25" width="310" height="270" rx="12" fill="#F1F8E9" stroke="#8BC34A" stroke-width="2.5"
+            class="organelo-shape" data-id="membrana-v" tabindex="0"/>
+          <!-- Vacuola central -->
+          <ellipse cx="180" cy="165" rx="80" ry="95" fill="#E0F7FA" stroke="#0097A7" stroke-width="2.5"
+            class="organelo-shape" data-id="vacuola-v" tabindex="0"/>
+          <text x="180" y="168" text-anchor="middle" font-size="10" fill="#006064" font-weight="bold">Vacuola</text>
+          <text x="180" y="182" text-anchor="middle" font-size="9" fill="#006064">Central</text>
+          <!-- Núcleo -->
+          <circle cx="90" cy="90" r="40" fill="#E8EAF6" stroke="#283593" stroke-width="2.5"
+            class="organelo-shape" data-id="nucleo-v" tabindex="0"/>
+          <circle cx="90" cy="90" r="16" fill="#C5CAE9" stroke="#283593" stroke-width="1.5"/>
+          <text x="90" y="88" text-anchor="middle" font-size="8" fill="#1A237E">Nucléolo</text>
+          <text x="90" y="102" text-anchor="middle" font-size="9" fill="#1A237E" font-weight="bold">Núcleo</text>
+          <!-- Cloroplastos -->
+          <ellipse cx="295" cy="90" rx="28" ry="16" fill="#A5D6A7" stroke="#2E7D32" stroke-width="2"
+            class="organelo-shape" data-id="cloro-v" tabindex="0"/>
+          <ellipse cx="280" cy="240" rx="28" ry="16" fill="#A5D6A7" stroke="#2E7D32" stroke-width="2"
+            class="organelo-shape" data-id="cloro-v" tabindex="0"/>
+          <text x="295" y="93" text-anchor="middle" font-size="8" fill="#1B5E20" font-weight="bold">Cloro.</text>
+          <text x="280" y="243" text-anchor="middle" font-size="8" fill="#1B5E20" font-weight="bold">Cloro.</text>
+          <!-- Mitocondrias -->
+          <ellipse cx="50" cy="200" rx="20" ry="11" fill="#C8E6C9" stroke="#388E3C" stroke-width="2"
+            class="organelo-shape" data-id="mito-v" tabindex="0"/>
+          <text x="50" y="203" text-anchor="middle" font-size="7" fill="#1B5E20">Mito.</text>
+          <!-- Ribosomas -->
+          <circle cx="155" cy="50" r="5" fill="#FFCCBC" stroke="#E64A19" stroke-width="1.5"
+            class="organelo-shape" data-id="ribo-v" tabindex="0"/>
+          <circle cx="200" cy="45" r="5" fill="#FFCCBC" stroke="#E64A19" stroke-width="1.5"
+            class="organelo-shape" data-id="ribo-v" tabindex="0"/>
+          <!-- Pared label -->
+          <text x="180" y="304" text-anchor="middle" font-size="9" fill="#4E342E" font-weight="bold">Pared Celular (celulosa)</text>
+        </svg>
+        <p class="click-hint"><i class="fas fa-hand-pointer"></i> Haz clic en un organelo para saber más</p>
+      </div>
+      <div class="organelo-info-panel" id="organeloPanel2">
+        <div class="organelo-placeholder">
+          <i class="fas fa-microscope"></i>
+          <p>Selecciona un organelo del diagrama para ver su información.</p>
+        </div>
+      </div>
+    </div>
+    <div class="organelos-grid">
+      <div class="organelo-btn" onclick="showOrganelo2('pared-v')"><span>🟫</span> Pared celular</div>
+      <div class="organelo-btn" onclick="showOrganelo2('membrana-v')"><span>🟢</span> Membrana plasmática</div>
+      <div class="organelo-btn" onclick="showOrganelo2('cloro-v')"><span>🌿</span> Cloroplastos</div>
+      <div class="organelo-btn" onclick="showOrganelo2('vacuola-v')"><span>🔵</span> Vacuola central</div>
+      <div class="organelo-btn" onclick="showOrganelo2('nucleo-v')"><span>🔷</span> Núcleo</div>
+      <div class="organelo-btn" onclick="showOrganelo2('mito-v')"><span>🟢</span> Mitocondrias</div>
+      <div class="organelo-btn" onclick="showOrganelo2('ribo-v')"><span>🟠</span> Ribosomas</div>
+    </div>
+  </section>
+
+  <!-- COMPARACIÓN -->
+  <section id="comparacion" class="section fade-in-section">
+    <div class="section-header">
+      <span class="section-badge">Tema 5</span>
+      <h2>Comparación: Animal vs. Vegetal</h2>
+    </div>
+    <div class="table-responsive">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th>Característica</th>
+            <th>🐾 Célula Animal</th>
+            <th>🌿 Célula Vegetal</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Pared celular</td><td class="cell-absent"><i class="fas fa-times"></i> Ausente</td><td class="cell-present"><i class="fas fa-check"></i> Presente (celulosa)</td></tr>
+          <tr><td>Cloroplastos</td><td class="cell-absent"><i class="fas fa-times"></i> Ausente</td><td class="cell-present"><i class="fas fa-check"></i> Presente</td></tr>
+          <tr><td>Vacuola</td><td class="cell-partial"><i class="fas fa-minus"></i> Pequeñas o ausentes</td><td class="cell-present"><i class="fas fa-check"></i> Grande y central</td></tr>
+          <tr><td>Centrosoma</td><td class="cell-present"><i class="fas fa-check"></i> Presente</td><td class="cell-absent"><i class="fas fa-times"></i> Generalmente ausente</td></tr>
+          <tr><td>Forma</td><td class="cell-partial">Irregular, flexible</td><td class="cell-partial">Regular, rígida</td></tr>
+          <tr><td>Lisosomas</td><td class="cell-present"><i class="fas fa-check"></i> Frecuentes</td><td class="cell-partial"><i class="fas fa-minus"></i> Raros</td></tr>
+          <tr><td>Función principal</td><td>Movilidad, reproducción</td><td>Fotosíntesis, almacén</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Memory game -->
+    <div class="minigame-box">
+      <h4><i class="fas fa-gamepad"></i> Juego: ¿De quién es este organelo?</h4>
+      <p class="minigame-desc">Lee el organelo y selecciona a qué célula pertenece. <span class="points-badge">+4 pts c/u</span></p>
+      <div id="orgGame">
+        <div class="org-card" id="orgCard"><span id="orgCardText">Cargando...</span></div>
+        <div class="org-buttons">
+          <button class="btn btn-animal" onclick="answerOrg('animal')">🐾 Solo Animal</button>
+          <button class="btn btn-vegetal" onclick="answerOrg('vegetal')">🌿 Solo Vegetal</button>
+          <button class="btn btn-ambas" onclick="answerOrg('ambas')">🔄 Ambas</button>
+        </div>
+        <div id="orgResult" class="flash-result"></div>
+        <div class="flash-score">Aciertos: <span id="orgScore">0</span> / <span id="orgTotal">0</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOTOSÍNTESIS -->
+  <section id="fotosintesis" class="section fade-in-section alt-bg">
+    <div class="section-header">
+      <span class="section-badge">Tema 6</span>
+      <h2>La Fotosíntesis</h2>
+    </div>
+    <div class="formula-box">
+      <div class="formula-text">
+        <span class="formula-part reactante">6CO₂ + 6H₂O</span>
+        <span class="formula-arrow">⟶<br><small>☀️ Luz solar</small></span>
+        <span class="formula-part producto">C₆H₁₂O₆ + 6O₂</span>
+      </div>
+    </div>
+    <div class="photo-steps">
+      <div class="photo-step">
+        <div class="step-icon">☀️</div>
+        <h4>Energía Solar</h4>
+        <p>Los cloroplastos absorben la luz solar mediante la clorofila.</p>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="photo-step">
+        <div class="step-icon">💧</div>
+        <h4>Agua y CO₂</h4>
+        <p>La planta toma agua del suelo (raíz) y CO₂ del aire (estomas).</p>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="photo-step">
+        <div class="step-icon">🍬</div>
+        <h4>Glucosa</h4>
+        <p>Se produce glucosa, el alimento de la planta.</p>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="photo-step">
+        <div class="step-icon">🌬️</div>
+        <h4>Oxígeno</h4>
+        <p>Se libera oxígeno como producto secundario, vital para los seres vivos.</p>
+      </div>
+    </div>
+
+    <!-- Ordenar pasos -->
+    <div class="minigame-box">
+      <h4><i class="fas fa-gamepad"></i> Mini-juego: Completa la ecuación</h4>
+      <p class="minigame-desc">Escribe el elemento que falta en la ecuación de fotosíntesis. <span class="points-badge">+5 pts</span></p>
+      <div class="equation-fill" id="eqFill">
+        <p class="eq-text">6CO₂ + <span class="eq-blank">______</span> → C₆H₁₂O₆ + 6O₂</p>
+        <div class="eq-options">
+          <button class="eq-btn" onclick="answerEq('6H₂O')">6H₂O</button>
+          <button class="eq-btn" onclick="answerEq('6O₂')">6O₂</button>
+          <button class="eq-btn" onclick="answerEq('ATP')">ATP</button>
+          <button class="eq-btn" onclick="answerEq('Glucosa')">Glucosa</button>
+        </div>
+        <div id="eqResult" class="flash-result"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACTIVIDAD DRAG & DROP -->
+  <section id="actividad" class="section fade-in-section">
+    <div class="section-header">
+      <span class="section-badge">🎮 Actividad</span>
+      <h2>Clasifica los Organelos</h2>
+    </div>
+    <p class="activity-desc">Arrastra cada organelo a la célula correcta. Gana <strong>+3 puntos</strong> por cada respuesta correcta.</p>
+    <div class="drag-game" id="dragGame">
+      <div class="drag-pieces" id="dragPieces">
+        <!-- Populated by JS -->
+      </div>
+      <div class="drag-targets">
+        <div class="drag-target" id="targetAnimal" ondragover="allowDrop(event)" ondrop="drop(event,'animal')">
+          <div class="target-header">🐾 Célula Animal</div>
+          <div class="target-zone" id="zoneAnimal"></div>
+        </div>
+        <div class="drag-target" id="targetVegetal" ondragover="allowDrop(event)" ondrop="drop(event,'vegetal')">
+          <div class="target-header">🌿 Célula Vegetal</div>
+          <div class="target-zone" id="zoneVegetal"></div>
+        </div>
+        <div class="drag-target" id="targetAmbas" ondragover="allowDrop(event)" ondrop="drop(event,'ambas')">
+          <div class="target-header">🔄 Ambas células</div>
+          <div class="target-zone" id="zoneAmbas"></div>
+        </div>
+      </div>
+    </div>
+    <div class="drag-actions">
+      <button class="btn btn-primary" onclick="checkDrag()"><i class="fas fa-check"></i> Verificar</button>
+      <button class="btn btn-outline" onclick="resetDrag()"><i class="fas fa-redo"></i> Reiniciar</button>
+    </div>
+    <div id="dragResult" class="drag-result"></div>
+  </section>
+
+  <!-- AUTOEVALUACIÓN QUIZ -->
+  <section id="quiz" class="section fade-in-section alt-bg">
+    <div class="section-header">
+      <span class="section-badge">✅ Autoevaluación</span>
+      <h2>Cuestionario Final</h2>
+    </div>
+    <p class="activity-desc">Responde las 5 preguntas. Cada respuesta correcta vale <strong>10 puntos</strong>. ¡Demuestra lo que aprendiste!</p>
+
+    <div class="quiz-container" id="quizContainer">
+      <div class="quiz-progress-bar">
+        <div class="quiz-progress-fill" id="quizProgress" style="width:0%"></div>
+      </div>
+      <div class="quiz-step" id="quizStep">Pregunta 1 de 5</div>
+
+      <!-- Q1 -->
+      <div class="quiz-question active" id="q1">
+        <div class="q-number">1</div>
+        <p class="q-text">¿Cuál es la <strong>unidad básica estructural y funcional</strong> de todos los seres vivos?</p>
+        <div class="q-options">
+          <label class="q-option"><input type="radio" name="q1" value="a"> El tejido</label>
+          <label class="q-option"><input type="radio" name="q1" value="b"> La célula</label>
+          <label class="q-option"><input type="radio" name="q1" value="c"> El órgano</label>
+          <label class="q-option"><input type="radio" name="q1" value="d"> El átomo</label>
+        </div>
+        <div class="q-feedback" id="f1"></div>
+      </div>
+
+      <!-- Q2 -->
+      <div class="quiz-question" id="q2">
+        <div class="q-number">2</div>
+        <p class="q-text">¿Qué organelo es <strong>exclusivo de la célula vegetal</strong> y realiza la fotosíntesis?</p>
+        <div class="q-options">
+          <label class="q-option"><input type="radio" name="q2" value="a"> Lisosoma</label>
+          <label class="q-option"><input type="radio" name="q2" value="b"> Mitocondria</label>
+          <label class="q-option"><input type="radio" name="q2" value="c"> Cloroplasto</label>
+          <label class="q-option"><input type="radio" name="q2" value="d"> Centrosoma</label>
+        </div>
+        <div class="q-feedback" id="f2"></div>
+      </div>
+
+      <!-- Q3 -->
+      <div class="quiz-question" id="q3">
+        <div class="q-number">3</div>
+        <p class="q-text">La principal diferencia entre una célula <strong>procariota</strong> y una <strong>eucariota</strong> es:</p>
+        <div class="q-options">
+          <label class="q-option"><input type="radio" name="q3" value="a"> El tamaño de la membrana plasmática</label>
+          <label class="q-option"><input type="radio" name="q3" value="b"> La presencia o ausencia de núcleo definido</label>
+          <label class="q-option"><input type="radio" name="q3" value="c"> La cantidad de citoplasma</label>
+          <label class="q-option"><input type="radio" name="q3" value="d"> La forma de la célula</label>
+        </div>
+        <div class="q-feedback" id="f3"></div>
+      </div>
+
+      <!-- Q4 -->
+      <div class="quiz-question" id="q4">
+        <div class="q-number">4</div>
+        <p class="q-text">¿Cuál es la <strong>función de las mitocondrias</strong>?</p>
+        <div class="q-options">
+          <label class="q-option"><input type="radio" name="q4" value="a"> Sintetizar proteínas</label>
+          <label class="q-option"><input type="radio" name="q4" value="b"> Almacenar agua y nutrientes</label>
+          <label class="q-option"><input type="radio" name="q4" value="c"> Producir energía (ATP)</label>
+          <label class="q-option"><input type="radio" name="q4" value="d"> Controlar la división celular</label>
+        </div>
+        <div class="q-feedback" id="f4"></div>
+      </div>
+
+      <!-- Q5 -->
+      <div class="quiz-question" id="q5">
+        <div class="q-number">5</div>
+        <p class="q-text">En la ecuación de la fotosíntesis: <em>6CO₂ + 6H₂O → ? + 6O₂</em>. ¿Qué se produce?</p>
+        <div class="q-options">
+          <label class="q-option"><input type="radio" name="q5" value="a"> Agua</label>
+          <label class="q-option"><input type="radio" name="q5" value="b"> ATP solamente</label>
+          <label class="q-option"><input type="radio" name="q5" value="c"> Glucosa (C₆H₁₂O₆)</label>
+          <label class="q-option"><input type="radio" name="q5" value="d"> Dióxido de carbono</label>
+        </div>
+        <div class="q-feedback" id="f5"></div>
+      </div>
+
+      <div class="quiz-nav">
+        <button class="btn btn-outline" id="prevBtn" onclick="quizPrev()" style="display:none"><i class="fas fa-arrow-left"></i> Anterior</button>
+        <button class="btn btn-primary" id="nextBtn" onclick="quizNext()">Siguiente <i class="fas fa-arrow-right"></i></button>
+        <button class="btn btn-success" id="submitBtn" onclick="submitQuiz()" style="display:none"><i class="fas fa-check-circle"></i> Ver Resultados</button>
+      </div>
+    </div>
+
+    <!-- Results -->
+    <div class="quiz-result" id="quizResult" style="display:none">
+      <div class="result-icon" id="resultIcon">🏆</div>
+      <h3 id="resultTitle">¡Excelente!</h3>
+      <div class="result-score-big" id="resultScore">50 / 50</div>
+      <p id="resultMsg">¡Dominaste el tema de la célula vegetal y animal!</p>
+      <div class="result-stars" id="resultStars"></div>
+      <div class="result-detail" id="resultDetail"></div>
+      <button class="btn btn-primary" onclick="resetQuiz()"><i class="fas fa-redo"></i> Intentar de nuevo</button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-cell">🧫</div>
+    <p><strong>I.E.P.S. N°10073 "Virgen de Fátima"</strong></p>
+    <p>Caserío Pamaca – Kañaris, Ferreñafe</p>
+    <p>Docente: Susana Olivos Quesquén | Ciencia y Tecnología – 1° de Secundaria</p>
+    <div class="footer-score-total">
+      <i class="fas fa-trophy"></i> Puntuación total: <strong id="footerScore">0</strong> pts
+    </div>
+  </footer>
+
+</main>
+
+<!-- Toast notification -->
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
